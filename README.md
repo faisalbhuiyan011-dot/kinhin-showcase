@@ -104,6 +104,6 @@ I built it with an AI coding assistant (Claude Code).
 
 A closed beta, then a public iOS launch. The open question for the beta is whether people keep coming back.
 
-I am happy to give a live demo or walk through the design.
+I am happy to give a live demo or walk through the design. [Message me on LinkedIn](https://www.linkedin.com/in/faisal-bhuiyan-uid/).
 
 **Faisal Bhuiyan**
