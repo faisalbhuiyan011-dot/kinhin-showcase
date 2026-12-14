@@ -1,6 +1,6 @@
 # Kinhin
 
-**An AI closet stylist for men.** Photograph your clothes once. Each morning Kinhin picks an outfit for the
+**An AI closet stylist.** Photograph your clothes once. Each morning Kinhin picks an outfit for the
 weather and the day ahead, from what you already own.
 
 `Expo SDK 58` · `React Native` · `TypeScript (strict)` · `Supabase Edge Functions (Deno)` · `Postgres + RLS` ·
@@ -10,7 +10,7 @@ Status: pre-launch, iOS first. The source code is private; this page describes t
 
 ## The problem
 
-Most men own enough clothes and still wear the same few combinations. Style apps tend to push shopping or
+Most people own enough clothes and still wear the same few combinations. Style apps tend to push shopping or
 guess confidently from very little. Kinhin starts from your own closet and earns trust before it gives advice.
 
 ## What it does
