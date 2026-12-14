@@ -8,6 +8,16 @@ weather and the day ahead, from what you already own.
 
 Status: pre-launch, iOS first. The source code is private; this page describes the product and its engineering.
 
+## A look at it
+
+| Today's pick, with the reason | First run: earn trust before advising | Dressing for an occasion |
+|---|---|---|
+| <img src="screenshots/today.png" width="250" alt="Today's outfit: oxford shirt, chinos, blazer and loafers, with why it works"> | <img src="screenshots/first-run.png" width="250" alt="First run screen asking for about 15 photographed pieces before the first pick"> | <img src="screenshots/plan.png" width="250" alt="Plan screen listing dress codes such as job interview and wedding guest"> |
+
+Screens are from the web build with sample clothes. Kinhin is designed for iPhone.
+
+**[Three problems I debugged while building it →](case-studies.md)**
+
 ## The problem
 
 Most people own enough clothes and still wear the same few combinations. Style apps tend to push shopping or
